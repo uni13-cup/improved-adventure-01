@@ -1,0 +1,1 @@
+web: gunicorn flask_app.run:create_app()
